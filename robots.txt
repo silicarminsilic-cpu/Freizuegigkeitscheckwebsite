@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /anfrage-erfolgreich/
+
+Host: https://freizuegigkeitscheck.ch
+Sitemap: https://freizuegigkeitscheck.ch/sitemap.xml
